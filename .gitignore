@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# AirSim & Unreal Engine Logs/Captures
+*.log
+*.tmp
+Captures/
+images/
+Recordings/
+*.csv
+*.xlsx
+.vscode/
